@@ -1,6 +1,6 @@
 services:
   qbit-vpn:
-    image: j4ym0/pia-qbittorrent:5.3.0-alpine
+    image: j4ym0/pia-qbittorrent:5.3.1-alpine
     container_name: qbitvpn
     cap_add:
       - NET_ADMIN
@@ -20,8 +20,9 @@ services:
       - PORT_FORWARDING=true
       - REGION=Netherlands
       - ALLOW_LOCAL_SUBNET_TRAFFIC=true
-      - USER=${PIA_USER}
-      - PASSWORD=${PIA_PASSWORD}
+      - PIA_USER=${PIA_USER}
+      - PIA_PASSWORD=${PIA_PASSWORD}
+      - VPN_CLIENT=wireguard
     extra_hosts:
       - "postgres:192.168.55.211"
     networks:
