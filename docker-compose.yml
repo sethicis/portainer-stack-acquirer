@@ -18,9 +18,9 @@ services:
       - GID=65536
       - TZ=America/Chicago
       - PORT_FORWARDING=true
-      - REGION=Netherlands
+      - PIA_REGION=mexico
       - ALLOW_LOCAL_SUBNET_TRAFFIC=true
-      - PIA_USER=${PIA_USER}
+      - PIA_USERNAME=${PIA_USERNAME}
       - PIA_PASSWORD=${PIA_PASSWORD}
       - VPN_CLIENT=wireguard
     extra_hosts:
