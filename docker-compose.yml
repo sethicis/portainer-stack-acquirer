@@ -42,7 +42,7 @@ services:
       - 8191:8191
     restart: unless-stopped
   radarr:
-    image: lscr.io/linuxserver/radarr:6.3.0
+    image: lscr.io/linuxserver/radarr:7.0.3
     container_name: radarr
     networks:
       - cross_net
